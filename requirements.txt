@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+langchain
+langchain-community
+faiss-cpu
+langchain-huggingface
+sentence-transformers
+langchain-text-splitters
+langchain-groq
+python-dotenv
+pytest

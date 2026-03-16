@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  api:
+    image: ai-rag-service
+    build: .
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+
